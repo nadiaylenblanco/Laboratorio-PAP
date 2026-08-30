@@ -1,0 +1,599 @@
+/* =========================
+   ESTILOS GENERALES
+   ========================= */
+
+   body {
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #E8EEF5;
+
+    color: #001433;
+}
+
+
+/* =========================
+   BARRA SUPERIOR
+   ========================= */
+
+.barra-superior {
+    width: 100%;
+
+    height: 25px;
+
+    background-color: #092D63;
+
+    color: white;
+}
+
+
+.barra-superior-contenido {
+    width: 90%;
+
+    max-width: 1200px;
+
+    height: 25px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* TEXTO INSTITUCIONAL */
+
+.texto-institucional {
+    display: flex;
+
+    align-items: center;
+
+    font-size: 9px;
+
+    white-space: nowrap;
+}
+
+
+.escudo {
+    margin-right: 6px;
+
+    font-size: 11px;
+}
+
+
+/* ICONO </> */
+
+.icono-codigo {
+    background-color: #00A86B;
+
+    color: white;
+
+    width: 16px;
+
+    height: 16px;
+
+    border-radius: 3px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 8px;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   MENU PRINCIPAL
+   ========================= */
+
+.menu {
+    width: 100%;
+
+    height: 55px;
+
+    background-color: #20478A;
+}
+
+
+.menu-contenido {
+    width: 90%;
+
+    max-width: 1200px;
+
+    height: 55px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+/* =========================
+   LOGO
+   ========================= */
+
+.logo {
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    flex-shrink: 0;
+}
+
+
+.logo img {
+    height: 48px;
+
+    width: auto;
+
+    max-width: 150px;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+
+/* =========================
+   OPCIONES DEL MENU
+   ========================= */
+
+.menu-opciones {
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 2px;
+}
+
+
+.menu-opciones a {
+    height: 40px;
+
+    padding: 0 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-sizing: border-box;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    white-space: nowrap;
+
+    border: 1px solid transparent;
+
+    border-radius: 3px;
+}
+
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.menu-opciones a:hover {
+    background-color: #28539A;
+}
+
+
+/* =========================
+   OPCION ACTIVA
+   ========================= */
+
+.menu-opciones a.activo {
+    border: 1px solid #F5A623;
+
+    background-color: transparent;
+
+    font-weight: bold;
+}
+
+
+.menu-opciones a.activo:hover {
+    background-color: #28539A;
+}
+
+
+/* =========================
+   ICONOS BUSCAR / USUARIO
+   ========================= */
+
+.menu-opciones .icono-menu {
+    width: 30px;
+
+    height: 30px;
+
+    padding: 0;
+
+    margin-left: 3px;
+
+    border-radius: 50%;
+
+    background-color: rgba(255, 255, 255, 0.10);
+
+    font-size: 18px;
+}
+
+
+.menu-opciones .icono-menu:hover {
+    background-color: rgba(255, 255, 255, 0.20);
+}
+
+
+/* =========================
+   CONTENIDO PRINCIPAL
+   ========================= */
+
+main {
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: 30px auto;
+}
+
+
+/* =========================
+   NUEVA RESERVA
+   ========================= */
+
+.reserva {
+    background-color: #E5F0FF;
+
+    border: 1px solid #CCE0FF;
+
+    padding: 25px;
+
+    margin-bottom: 30px;
+}
+
+
+.reserva h2 {
+    color: #003D99;
+
+    margin-top: 0;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   CAMPOS
+   ========================= */
+
+.campo {
+    margin-bottom: 20px;
+}
+
+
+.campo label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+
+    color: #001433;
+}
+
+
+input,
+select {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #99C2FF;
+
+    border-radius: 3px;
+
+    background-color: white;
+
+    color: #001433;
+
+    font-size: 16px;
+
+    box-sizing: border-box;
+}
+
+
+input:focus,
+select:focus {
+    outline: 2px solid #66A3FF;
+
+    border-color: #0066FF;
+}
+
+
+/* =========================
+   FECHA Y HORA
+   ========================= */
+
+input[type="date"],
+input[type="time"] {
+    background-color: white;
+
+    color: #001433;
+}
+
+
+/* =========================
+   BOTON REALIZAR RESERVA
+   ========================= */
+
+#enviar {
+    text-align: right;
+
+    margin-top: 25px;
+}
+
+
+#enviar input[type="submit"] {
+    width: auto;
+
+    background-color: #0066FF;
+
+    color: white;
+
+    border: none;
+
+    padding: 13px 25px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+#enviar input[type="submit"]:hover {
+    background-color: #0052CC;
+}
+
+
+/* =========================
+   MIS RESERVAS
+   ========================= */
+
+.reservas {
+    background-color: #E5F0FF;
+
+    border: 1px solid #CCE0FF;
+
+    padding: 25px;
+}
+
+
+.reservas h2 {
+    color: #003D99;
+
+    margin-top: 0;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   TABLA
+   ========================= */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background-color: white;
+}
+
+
+th {
+    background-color: #003D99;
+
+    color: white;
+
+    padding: 14px;
+
+    text-align: left;
+}
+
+
+td {
+    padding: 14px;
+
+    border-bottom: 1px solid #CCE0FF;
+
+    color: #001433;
+}
+
+
+tr:hover {
+    background-color: #E5F0FF;
+}
+
+
+/* =========================
+   BOTONES EDITAR / CANCELAR
+   ========================= */
+
+td button {
+    background-color: #3385FF;
+
+    color: white;
+
+    border: none;
+
+    padding: 8px 12px;
+
+    margin-right: 5px;
+
+    cursor: pointer;
+}
+
+
+td button:hover {
+    background-color: #0052CC;
+}
+
+
+/* =========================
+   PIE DE PAGINA
+   ========================= */
+
+footer {
+    background-color: #033465;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    margin-top: 40px;
+}
+
+
+footer p {
+    margin: 0;
+}
+
+
+/* =========================
+   PANTALLAS MEDIANAS
+   ========================= */
+
+@media (max-width: 900px) {
+
+    .barra-superior-contenido,
+    .menu-contenido {
+        width: 95%;
+    }
+
+
+    .texto-institucional {
+        font-size: 8px;
+    }
+
+
+    .logo img {
+        height: 44px;
+
+        max-width: 130px;
+    }
+
+
+    .menu-opciones a {
+        padding: 0 9px;
+
+        font-size: 11px;
+    }
+
+}
+
+
+/* =========================
+   PANTALLAS PEQUEÑAS
+   ========================= */
+
+@media (max-width: 700px) {
+
+    .barra-superior {
+        height: 30px;
+    }
+
+
+    .barra-superior-contenido {
+        height: 30px;
+    }
+
+
+    .texto-institucional {
+        font-size: 7px;
+
+        white-space: normal;
+    }
+
+
+    .menu {
+        height: auto;
+    }
+
+
+    .menu-contenido {
+        height: auto;
+
+        display: block;
+    }
+
+
+    .logo {
+        height: 65px;
+
+        justify-content: center;
+    }
+
+
+    .logo img {
+        height: 55px;
+    }
+
+
+    .menu-opciones {
+        height: auto;
+
+        padding-bottom: 10px;
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+    }
+
+
+    .menu-opciones a {
+        height: 38px;
+
+        padding: 0 12px;
+
+        font-size: 12px;
+    }
+
+
+    main {
+        width: 95%;
+    }
+
+
+    table {
+        font-size: 14px;
+    }
+
+
+    th,
+    td {
+        padding: 10px;
+    }
+
+}

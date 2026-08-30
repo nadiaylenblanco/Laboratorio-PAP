@@ -1,0 +1,363 @@
+<!doctype html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Reservas</title>
+
+    <link rel="stylesheet" href="reservas.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         CABECERA
+         ========================= -->
+
+    <header>
+
+
+        <!-- =========================
+             BARRA SUPERIOR
+             ========================= -->
+
+        <div class="barra-superior">
+
+            <div class="barra-superior-contenido">
+
+                <div class="texto-institucional">
+
+                    <span class="escudo"></span>
+
+                    Sitio oficial de la Secretaría de Educación Física,
+                    Deporte y Recreación de la Intendencia de Montevideo
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             MENU PRINCIPAL
+             ========================= -->
+
+        <nav class="menu">
+
+            <div class="menu-contenido">
+
+
+                <!-- LOGO -->
+
+                <div class="logo">
+
+                    <img
+                        src="logo.png"
+                        alt="Logo del sistema"
+                    >
+
+                </div>
+
+
+                <!-- OPCIONES DEL MENU -->
+
+                <div class="menu-opciones">
+
+
+                    <a href="#" class="activo">
+                        Reservas
+                    </a>
+
+
+                    <a href="#">
+                        Espacios
+                    </a>
+
+
+                    <a href="#">
+                        Reportes
+                    </a>
+
+
+                    <!-- BUSCAR -->
+
+                    <a href="#" class="icono-menu" aria-label="Buscar">
+
+                        <span>⌕</span>
+
+                    </a>
+
+
+                    <!-- USUARIO -->
+
+                    <a href="#" class="icono-menu" aria-label="Usuario">
+
+                        <span>♙</span>
+
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================
+         CONTENIDO PRINCIPAL
+         ========================= -->
+
+    <main>
+
+
+        <!-- =========================
+             NUEVA RESERVA
+             ========================= -->
+
+        <section class="reserva">
+
+            <h2>
+                Nueva Reserva
+            </h2>
+
+
+            <form id="formReserva">
+
+
+                <!-- ESPACIO DEPORTIVO -->
+
+                <div class="campo">
+
+                    <label for="espacio">
+                        Espacio deportivo:
+                    </label>
+
+                    <select
+                        id="espacio"
+                        name="espacio"
+                    >
+
+                        <option value="">
+                            Seleccione un espacio
+                        </option>
+
+                        <option value="futbol">
+                            Cancha de fútbol
+                        </option>
+
+                        <option value="basquetbol">
+                            Cancha de básquetbol
+                        </option>
+
+                        <option value="tenis">
+                            Cancha de tenis
+                        </option>
+
+                        <option value="gimnasio">
+                            Gimnasio
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- FECHA -->
+
+                <div class="campo">
+
+                    <label for="fecha">
+                        Fecha:
+                    </label>
+
+                    <input
+                        type="date"
+                        id="fecha"
+                        name="fecha"
+                    >
+
+                </div>
+
+
+                <!-- HORA -->
+
+                <div class="campo">
+
+                    <label for="hora">
+                        Hora:
+                    </label>
+
+                    <input
+                        type="time"
+                        id="hora"
+                        name="hora"
+                    >
+
+                </div>
+
+
+                <!-- DURACION -->
+
+                <div class="campo">
+
+                    <label for="duracion">
+                        Duración:
+                    </label>
+
+                    <select
+                        id="duracion"
+                        name="duracion"
+                    >
+
+                        <option value="">
+                            Seleccione una duración
+                        </option>
+
+                        <option value="1">
+                            1 hora
+                        </option>
+
+                        <option value="2">
+                            2 horas
+                        </option>
+
+                        <option value="3">
+                            3 horas
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- BOTON -->
+
+                <div id="enviar">
+
+                    <input
+                        type="submit"
+                        value="Realizar Reserva"
+                    >
+
+                </div>
+
+
+            </form>
+
+        </section>
+
+
+
+        <!-- =========================
+             MIS RESERVAS
+             ========================= -->
+
+        <section class="reservas">
+
+            <h2>
+                Mis Reservas
+            </h2>
+
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Espacio
+                        </th>
+
+                        <th>
+                            Fecha
+                        </th>
+
+                        <th>
+                            Hora
+                        </th>
+
+                        <th>
+                            Duración
+                        </th>
+
+                        <th>
+                            Acciones
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    <tr>
+
+                        <td>
+                            Cancha de fútbol
+                        </td>
+
+                        <td>
+                            30/08/2026
+                        </td>
+
+                        <td>
+                            18:00
+                        </td>
+
+                        <td>
+                            1 hora
+                        </td>
+
+                        <td>
+
+                            <button type="button">
+                                Editar
+                            </button>
+
+                            <button type="button">
+                                Cancelar
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================
+         PIE DE PAGINA
+         ========================= -->
+
+    <footer>
+
+        <p></p>
+
+    </footer>
+
+
+</body>
+
+</html>
